@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-01",
+    "slot": "morning",
+    "slot_label": "조간",
+    "published_at": "2026-12-01T06:55:01.456203+09:00",
+    "window_start": "2026-11-30T18:05:01.231764+09:00",
+    "window_end": "2026-12-01T06:05:01.231764+09:00",
+    "title": "앤스로픽 차세대 모델 루머와 오픈AI 및 구글 주요 AI 동향",
+    "chars": 1203,
+    "source_chars": 181053,
+    "title_method": "llm",
+    "brand": "네온 두부"
+  },
+  {
     "date": "2026-11-30",
     "slot": "evening",
     "slot_label": "석간",
