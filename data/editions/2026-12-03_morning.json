@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-03",
+  "slot": "morning",
+  "slot_label": "조간",
+  "published_at": "2026-12-03T06:55:01.541155+09:00",
+  "window_start": "2026-12-02T18:05:01.572422+09:00",
+  "window_end": "2026-12-03T06:05:01.572422+09:00",
+  "title": "오픈에이아이 앤스로픽 구글의 주요 인공지능 모델 업데이트 및 업계 동향",
+  "body": "이것만 봐도 배부른 알짜배기만 모았습니다. ## 1. OpenAI 및 ChatGPT 주요 업데이트 - ChatGPT Plus, Pro, Business, Enterprise 플랜 사용자를 대상으로 'Dots' 기능이 유럽 연합(EU) 및 영국을 포함해 전 세계적으로 확장 적용된다는 소식이 공식 페이지를 통해 공개됨. - 모바일 앱 UI 개편 작업과 함께 기존 Chat 및 Work 관련 기능 인터페이스 통합 및 개선 작업이 진행 중. ## 2. Anthropic (Claude) 모델 라우팅 및 테스트 현황 - Anthropic이 Sonnet Next 및 Opus Next의 새로운 체크포인트를 비공개로 순차 테스트 중이라는 정황이 공유됨 (한 유저 주장). - 사용자들은 추론 설정 값(Reasoning effort value) 태그를 확인하는 방식으로 신규 체크포인트 라우팅 여부를 구분하고 있으며, Sonnet Next는 15 및 40, Opus Next는 25 수준의 수치가 확인되는 것으로 알려짐 (한 유저 주장). - Anthropic 공식 리서치를 통해 로직 버그 탐지(finding logic bugs) 관련 최신 연구 내용이 공개됨. ## 3. Google 및 Gemini 관련 소식 - Google DeepMind의 Gemini 4 Audio 모델 카드 페이지가 확인됨. - Google과 Unity가 협력하여 개발 중인 게임 개발 에이전트 'Unity Spark'의 베타 테스트 및 초대가 진행 중 (한 유저 주장). - Gemini 웹 환경에서 Nano Banana 2.1 모델이 반투명 유리 및 김 서림 등의 섬세한 투명 배경 처리를 지원하기 시작했으며, 차세대 이미지 모델 적용 가능성이 언급됨 (한 유저 주장). - 사진 편집 기능을 지원하는 Gemini Tasks 기능이 일부 사용자 및 지역을 대상으로 테스트되고 있음 (한 유저 주장). ## 4. 기타 주요 AI 모델 및 업계 동향 - OpenRouter에 Amazon Ergo 1.0 모델이 등록되었으며, 생성 속도는 빠르나 토큰 사용 효율은 상대적으로 낮다는 평가가 있음 (한 유저 주장). - Cognition(Devin) 개발진은 SWE-2.1 모델이 2주 후 종료되는 것이 아니며, 다음 SWE 모델이 출시될 때까지 지속적으로 무료 제공된다고 안내함. - AI 모델(Fable 5.2 등)을 활용해 정수 수열 관련 수학 미해결 명제를 증명하고 Lean 검증을 완료하는 프로젝트 사례가 공유됨 (한 유저 주장). - NSA(미국 국가안보국)에서 양자 컴퓨터 위협에 대응하기 위한 양자후 암호(PQC) 전환 권고안을 발표함.",
+  "chars": 1295,
+  "source_chars": 187537,
+  "title_method": "llm",
+  "brand": "네온 두부"
+}

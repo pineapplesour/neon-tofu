@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-03",
+    "slot": "morning",
+    "slot_label": "조간",
+    "published_at": "2026-12-03T06:55:01.541155+09:00",
+    "window_start": "2026-12-02T18:05:01.572422+09:00",
+    "window_end": "2026-12-03T06:05:01.572422+09:00",
+    "title": "오픈에이아이 앤스로픽 구글의 주요 인공지능 모델 업데이트 및 업계 동향",
+    "chars": 1295,
+    "source_chars": 187537,
+    "title_method": "llm",
+    "brand": "네온 두부"
+  },
+  {
     "date": "2026-12-02",
     "slot": "evening",
     "slot_label": "석간",
