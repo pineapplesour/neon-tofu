@@ -1,6 +1,19 @@
 [
   {
     "date": "2026-12-02",
+    "slot": "evening",
+    "slot_label": "석간",
+    "published_at": "2026-12-02T18:55:01.282468+09:00",
+    "window_start": "2026-12-02T06:05:01.198070+09:00",
+    "window_end": "2026-12-02T18:05:01.198070+09:00",
+    "title": "주요 빅테크 AI 모델 개발 소식과 성능 평가 및 시장 동향 요약",
+    "chars": 1093,
+    "source_chars": 190154,
+    "title_method": "llm",
+    "brand": "네온 두부"
+  },
+  {
+    "date": "2026-12-02",
     "slot": "morning",
     "slot_label": "조간",
     "published_at": "2026-12-02T06:55:01.555897+09:00",
