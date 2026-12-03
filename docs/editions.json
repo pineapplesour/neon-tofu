@@ -1,6 +1,19 @@
 [
   {
     "date": "2026-12-03",
+    "slot": "evening",
+    "slot_label": "석간",
+    "published_at": "2026-12-03T18:55:01.534807+09:00",
+    "window_start": "2026-12-03T06:05:02.120918+09:00",
+    "window_end": "2026-12-03T18:05:02.120918+09:00",
+    "title": "아마존 신규 모델 출시와 차세대 AI 루머 및 성능 동향 요약",
+    "chars": 2940,
+    "source_chars": 178828,
+    "title_method": "llm",
+    "brand": "네온 두부"
+  },
+  {
+    "date": "2026-12-03",
     "slot": "morning",
     "slot_label": "조간",
     "published_at": "2026-12-03T06:55:01.541155+09:00",
