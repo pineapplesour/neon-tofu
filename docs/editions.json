@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-04",
+    "slot": "morning",
+    "slot_label": "조간",
+    "published_at": "2026-12-04T06:55:01.568805+09:00",
+    "window_start": "2026-12-03T18:05:01.754568+09:00",
+    "window_end": "2026-12-04T06:05:01.754568+09:00",
+    "title": "미공개 AI 모델 유출 정보 및 업계 동향 소식 모음",
+    "chars": 2265,
+    "source_chars": 195119,
+    "title_method": "llm",
+    "brand": "네온 두부"
+  },
+  {
     "date": "2026-12-03",
     "slot": "evening",
     "slot_label": "석간",

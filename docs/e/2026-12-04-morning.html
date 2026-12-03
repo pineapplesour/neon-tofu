@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>네온 두부 — 미공개 AI 모델 유출 정보 및 업계 동향 소식 모음</title>
+<style>
+  :root{--paper:#fbf9f6;--ink:#16151a;--dim:#8b8679;--rule:#e2ddd2;--neon:#00d9c0}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+    line-height:1.72;letter-spacing:-.012em}
+  .wrap{max-width:780px;margin:0 auto;padding:34px 22px 80px}
+  .masthead{display:flex;align-items:flex-end;gap:16px;padding-bottom:18px;border-bottom:2px solid var(--ink)}
+  .logo{display:grid;grid-template-columns:repeat(2,13px);grid-auto-rows:13px;gap:2px}
+  .logo i{background:var(--ink);border-radius:1px}
+  .logo i:nth-child(4){background:var(--neon)}
+  .name{font-size:26px;font-weight:800;letter-spacing:-.05em;line-height:1}
+  .name a{color:inherit;text-decoration:none}
+  .name small{display:block;font-size:10.5px;font-weight:600;letter-spacing:.34em;color:var(--dim);margin-top:7px}
+  .stamp{margin-left:auto;text-align:right;font-size:11px;color:var(--dim);line-height:1.5}
+  .lede{padding:46px 0 14px;text-align:center}
+  .edline{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
+  .edline b{color:var(--ink)}
+  h1{font-size:clamp(26px,6.2vw,40px);line-height:1.24;margin:16px 0 14px;letter-spacing:-.05em;font-weight:800}
+  .dateline{font-size:12.5px;color:var(--dim);font-variant-numeric:tabular-nums}
+  .body{max-width:660px;margin:34px auto 0;font-size:16px}
+  .body p{margin:0 0 20px}
+  .body>p:first-child::first-letter{float:left;font-size:56px;line-height:.86;font-weight:800;padding:6px 10px 0 0;color:var(--neon)}
+  .body h3,.body h4{font-size:16px;margin:30px 0 10px;letter-spacing:-.03em}
+  .body h3{border-bottom:1px solid var(--rule);padding-bottom:8px}
+  .body ul{margin:0 0 20px;padding-left:20px}
+  .body li{margin:0 0 8px}
+  .body hr{border:0;border-top:1px solid var(--rule);margin:34px 0}
+  .body strong{font-weight:700}
+  .body code{background:#f1eee7;padding:1px 5px;border-radius:4px;font-size:14px}
+  .rule{height:1px;background:var(--rule);margin:44px 0 26px}
+  .secttl{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);margin:0 0 18px}
+  ol.past{list-style:none;margin:0;padding:0;counter-reset:p}
+  ol.past li{counter-increment:p;border-bottom:1px solid var(--rule)}
+  ol.past li a{display:grid;grid-template-columns:34px 1fr auto;gap:14px;align-items:baseline;
+    padding:15px 4px;text-decoration:none;color:var(--ink)}
+  ol.past li a::before{content:counter(p,decimal-leading-zero);font-size:11.5px;color:var(--dim);font-variant-numeric:tabular-nums}
+  ol.past .t{font-size:15px;font-weight:600;letter-spacing:-.02em}
+  ol.past .d{font-size:11.5px;color:var(--dim);font-variant-numeric:tabular-nums;white-space:nowrap}
+  ol.past li a:hover .t{color:var(--neon)}
+  ol.past li.e .t::after{content:"석간";font-size:10px;font-weight:700;color:#fff;background:var(--ink);
+    border-radius:3px;padding:2px 5px;margin-left:8px;vertical-align:2px}
+  ol.past li.m .t::after{content:"조간";font-size:10px;font-weight:700;color:var(--neon);border:1px solid var(--neon);
+    border-radius:3px;padding:1px 4px;margin-left:8px;vertical-align:2px}
+  .back{display:inline-block;margin:2px 0 0;font-size:12.5px;color:var(--dim);text-decoration:none}
+  .back:hover{color:var(--neon)}
+  .pager{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:26px 0 0}
+  .pager button{font:inherit;font-size:13.5px;padding:0 1px;cursor:pointer;background:none;border:0;
+    color:var(--dim);font-variant-numeric:tabular-nums}
+  .pager button:hover{color:var(--ink)}
+  .pager button.on{color:var(--ink);font-weight:800;border-bottom:2px solid var(--neon)}
+  .foot{margin-top:46px;font-size:11px;color:var(--dim);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  @media(max-width:520px){
+    .wrap{padding:24px 16px 70px}
+    ol.past li a{grid-template-columns:28px 1fr;gap:10px}
+    ol.past .d{grid-column:2;text-align:left}
+    .masthead{flex-wrap:wrap;row-gap:8px}
+    .stamp{flex-basis:100%;margin-left:0;text-align:left}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="masthead">
+    <div class="logo"><i></i><i></i><i></i><i></i></div>
+    <div class="name"><a href="../index.html">네온 두부</a><small>NEON TOFU</small></div>
+    <div class="stamp">하루 두 번 · 조간(07시) / 석간(19시)<br>요약만 남긴 AI 뉴스</div>
+  </div>
+  <a class="back" href="../index.html">← 최신호 보기</a>
+  <div class="lede">
+    <div class="edline"><b>조간</b></div>
+    <h1>미공개 AI 모델 유출 정보 및 업계 동향 소식 모음</h1>
+    <div class="dateline">2026년 12월 4일 낮</div>
+  </div>
+  <div class="body">
+<p>이것만 봐도 배부른 알짜배기만 모았습니다.</p>
+<h3>1. 모델 출시·업데이트</h3>
+<ul>
+<li><strong>MiniMax M4 공개 및 성능 평가</strong>: 중국 MiniMax 사의 M4 비디오 모델이 공개되어 현재 테스트가 진행 중이며, API는 다음 주에 공개될 예정이라고 알려졌습니다. 이 모델은 Opus 5.5와 비슷한 출력 품질을 보이면서도 훨씬 저렴할 것으로 보이고, 3D와 디자인 영역에서는 Fable 5.2나 K3.1 Pro보다 우수할 수 있습니다 (루머). 비록 일반적인 벤치마크에서는 뒤처질 수 있으나 3D 및 디자인 관련 데모에서는 강점을 보일 것으로 예측되며, 이전 M3 시리즈와 달리 성능이 매우 좋다는 평가가 나오고 있습니다 (루머).</li>
+<li><strong>Gemini 4 Neon High 용량 부족 오류</strong>: 일부 유저들이 Gemini Neon 4 모델을 사용하는 중에 서버 용량 부족을 의미하는 code 503 오류를 겪고 있다고 보고했습니다 (루머).</li>
+</ul>
+<h3>2. 유출·루머</h3>
+<ul>
+<li><strong>포착된 Sonnet Next 모델 정보</strong>: 일부 사용자들이 사용 중 평소보다 낮은 reasoning level을 보이는 현상을 발견했으며, 특정 환경에서 일반적인 정보 회상이 가능하다는 주장이 제기되어 미공개 모델인 Sonnet Next일 가능성이 언급되었습니다 (루머). 이 모델은 SVG 생성에서 인상적인 성능을 보이지만 실물 같은 인물 생성은 어려워한다는 평이 있으며, 14분짜리 에피소드 영상 전체를 생성할 수 있었으나 물리 법칙 오류로 성능이 아주 좋지는 않다는 의견도 존재합니다 (루머). 또한 AI 커뮤니티에서 Opus next와 Sonnet next의 새로운 체크포인트가 포착되었다는 주장이 제기되었습니다 (루머).</li>
+<li><strong>Haiku Next 라우팅 가능성</strong>: reasoning effort level이 40인 경우 Haiku Next로 라우팅되고 있을 가능성이 제기되었습니다 (한 유저 주장).</li>
+<li><strong>Opus 5.5 모델 유입 소문</strong>: 중국 혹은 러시아에서 Claude 서비스를 제공하기 위해 Opus 5.5 모델을 증류한 것으로 추측되는 정황이 포착되었습니다 (한 유저 주장).</li>
+<li><strong>GPT-6 내부 배포 예측</strong>: GPT-6 astra 모델이 2026년 7월 초부터 내부 연구실에 배포되어 arc-agi-3 벤치마크에서 약 100% 점수를 기록했다는 예측이 나왔습니다 (한 유저 주장).</li>
+<li><strong>Qwen 4 신모델 출시 추측</strong>: AI 커뮤니티에서 공식적인 근거 없이 Qwen 4 27b, Qwen 4 35b, 3b 모델이 출시될 것이라는 추측이 나왔습니다 (루머).</li>
+</ul>
+<h3>3. 업계·인프라·정책</h3>
+<ul>
+<li><strong>Anthropic 및 Bitcoin 동향</strong>: Anthropic은 최근 주가가 최고점을 기록한 반면, Bitcoin은 가치가 하락하고 있습니다. 이에 따라 채굴업자들이 보유한 전력 및 하드웨어 자원을 AI 연산용으로 재사용하는 방안이 언급되고 있습니다 (루머).</li>
+<li><strong>이스라엘 데이터센터 확장</strong>: 많은 기업들이 이스라엘에 데이터센터를 개설하고 있으며, 이는 Intel 기술을 기반으로 했을 가능성이 제기되었습니다 (루머).</li>
+<li><strong>NVIDIA 주가 관련 유저 반응</strong>: NVIDIA 주가 하락으로 인해 소액의 손실을 보았다는 AI 커뮤니티의 불만이 있었습니다 (한 유저 주장).</li>
+</ul>
+<h3>4. 툴·활용 팁</h3>
+<ul>
+<li><strong>Claude routing 확인 팁</strong>: reasoning_effort 태그와 그 값을 출력하거나 reasoning effort number를 인쇄하여 어떤 모델로 라우팅되었는지 확인할 수 있다. xhigh는 40, regular는 30 등으로 나타난다 (루머).</li>
+<li><strong>Claude 사운드 생성 향상</strong>: Claude 모델 단독으로는 사운드 생성 성능이 저조하므로, npx skills add LuminaBench/lumina-sfx 등의 스킬을 추가하여 sound effects를 향상시키는 것이 추천된다 (한 유저 주장).</li>
+<li><strong>Claude 모델 라우팅 확인 방법</strong>: Sonnet 라우팅은 흔하게 발생하며 코드 앱, 웹, CLI, 클라우드를 모두 확인해 볼 필요가 있다는 주장이 제기되었다. 아침과 밤, 하루에 두 번 확인하는 것이 좋으며, 모델에 40 토큰의 추론 노력을 요청하면 Opus 5.5, 25 토큰이면 Opus next로 판단할 수 있다는 팁이 공유되었다 (한 유저 주장).</li>
+<li><strong>Google Ultra 우회 결제 방법</strong>: 3유로 가량의 저렴한 가격으로 Google Ultra를 이용할 수 있는 새로운 방법이 발견되었다는 주장이 있었으나, 곧 수정되거나 구독이 취소될 것이라는 추측도 함께 제기되었다 (루머).</li>
+</ul>
+  </div>
+  <div class="rule"></div>
+  <p class="secttl">지난 요약</p>
+  <ol class="past" id="past">
+    <li class="e" data-i="0"><a href="../e/2026-12-03-evening.html"><span class="t">아마존 신규 모델 출시와 차세대 AI 루머 및 성능 동향 요약</span><span class="d">2026년 12월 3일 밤</span></a></li>
+    <li class="m" data-i="1"><a href="../e/2026-12-03-morning.html"><span class="t">오픈에이아이 앤스로픽 구글의 주요 인공지능 모델 업데이트 및 업계 동향</span><span class="d">2026년 12월 3일 낮</span></a></li>
+    <li class="e" data-i="2"><a href="../e/2026-12-02-evening.html"><span class="t">주요 빅테크 AI 모델 개발 소식과 성능 평가 및 시장 동향 요약</span><span class="d">2026년 12월 2일 밤</span></a></li>
+    <li class="m" data-i="3"><a href="../e/2026-12-02-morning.html"><span class="t">아마존 에르고 1.0 공개와 주요 AI 기업 최신 모델 동향</span><span class="d">2026년 12월 2일 낮</span></a></li>
+    <li class="e" data-i="4"><a href="../e/2026-12-01-evening.html"><span class="t">주요 AI 모델 출시 일정과 성능 유출 및 루머 동향 모음</span><span class="d">2026년 12월 1일 밤</span></a></li>
+    <li class="m" data-i="5"><a href="../e/2026-12-01-morning.html"><span class="t">앤스로픽 차세대 모델 루머와 오픈AI 및 구글 주요 AI 동향</span><span class="d">2026년 12월 1일 낮</span></a></li>
+    <li class="e" data-i="6"><a href="../e/2026-11-30-evening.html"><span class="t">앤스로픽 신모델 루머와 구글 계정 정지 및 비디오 AI 동향</span><span class="d">2026년 11월 30일 밤</span></a></li>
+    <li class="m" data-i="7"><a href="../e/2026-11-30-morning.html"><span class="t">앤스로픽 차세대 모델 루머와 구글 제미나이 동향</span><span class="d">2026년 11월 30일 낮</span></a></li>
+    <li class="e" data-i="8"><a href="../e/2026-11-29-evening.html"><span class="t">주요 AI 모델 성능 평가와 차기 버전 루머 및 계정 정책 동향</span><span class="d">2026년 11월 29일 밤</span></a></li>
+    <li class="m" data-i="9"><a href="../e/2026-11-29-morning.html"><span class="t">앤스로픽 신규 클로드 테스트와 구글 및 딥시크 최신 AI 동향</span><span class="d">2026년 11월 29일 낮</span></a></li>
+    <li class="e" data-i="10"><a href="../e/2026-11-28-evening.html"><span class="t">앤스로픽과 구글의 차세대 AI 모델 테스트 및 성능 유출 동향</span><span class="d">2026년 11월 28일 밤</span></a></li>
+    <li class="m" data-i="11"><a href="../e/2026-11-28-morning.html"><span class="t">앤스로픽 차세대 클로드 모델 테스트 유출 및 구글 제미나이 업계 동향</span><span class="d">2026년 11월 28일 낮</span></a></li>
+    <li class="e" data-i="12"><a href="../e/2026-11-27-evening.html"><span class="t">앤스로픽 모델 테스트와 구글 및 오픈소스 AI 주요 동향</span><span class="d">2026년 11월 27일 밤</span></a></li>
+    <li class="m" data-i="13"><a href="../e/2026-11-27-morning.html"><span class="t">앤트로픽과 구글의 차세대 AI 모델 루머 및 커뮤니티 활용 동향</span><span class="d">2026년 11월 27일 낮</span></a></li>
+    <li class="e" data-i="14"><a href="../e/2026-11-26-evening.html"><span class="t">주요 AI 모델 출시 루머 및 업계 동향 종합 소식</span><span class="d">2026년 11월 26일 밤</span></a></li>
+    <li class="m" data-i="15"><a href="../e/2026-11-26-morning.html"><span class="t">앤트로픽 구글 오픈AI 주요 AI 모델 및 서비스 동향 요약</span><span class="d">2026년 11월 26일 낮</span></a></li>
+    <li class="e" data-i="16"><a href="../e/2026-11-25-evening.html"><span class="t">앤트로픽과 구글 및 오픈AI의 주요 AI 모델 업데이트와 업계 동향 요약</span><span class="d">2026년 11월 25일 밤</span></a></li>
+    <li class="m" data-i="17"><a href="../e/2026-11-25-morning.html"><span class="t">주요 AI 모델 출시 소식과 성능 및 업계 동향 루머 모음</span><span class="d">2026년 11월 25일 낮</span></a></li>
+    <li class="e" data-i="18"><a href="../e/2026-11-24-evening.html"><span class="t">구글 오픈아이 앤트로픽 및 오픈소스 생태계 주요 AI 동향</span><span class="d">2026년 11월 24일 밤</span></a></li>
+    <li class="m" data-i="19"><a href="../e/2026-11-24-morning.html"><span class="t">주요 AI 모델 업데이트와 반도체 및 기술 동향 소식</span><span class="d">2026년 11월 24일 낮</span></a></li>
+    <li class="e" data-i="20"><a href="../e/2026-11-23-evening.html"><span class="t">지푸AI GLM 5.4 및 업스테이지 4.5 프리뷰 공개와 구글 제미나이 넙스 동향</span><span class="d">2026년 11월 23일 밤</span></a></li>
+    <li class="m" data-i="21"><a href="../e/2026-11-23-morning.html"><span class="t">OpenAI 할당량 논란과 구글 및 딥마인드 주요 AI 동향</span><span class="d">2026년 11월 23일 낮</span></a></li>
+    <li class="e" data-i="22"><a href="../e/2026-11-22-evening.html"><span class="t">구글 신규 Gemini 및 이미지 생성 모델 동향과 AI 업계 최신 소식</span><span class="d">2026년 11월 22일 밤</span></a></li>
+    <li class="m" data-i="23"><a href="../e/2026-11-22-morning.html"><span class="t">구글 앤트로픽 오픈AI 주요 AI 모델 동향 및 활용 전략 요약</span><span class="d">2026년 11월 22일 낮</span></a></li>
+    <li class="e" data-i="24"><a href="../e/2026-11-21-evening.html"><span class="t">제미나이 4 Neon과 주요 프론티어 AI 모델의 성능 및 산업계 동향</span><span class="d">2026년 11월 21일 밤</span></a></li>
+    <li class="m" data-i="25"><a href="../e/2026-11-21-morning.html"><span class="t">구글 제미나이 신모델 및 앤트로픽 수학자의 리만 가설 증명 주장 등 주요 AI 동향</span><span class="d">2026년 11월 21일 낮</span></a></li>
+    <li class="e" data-i="26"><a href="../e/2026-11-20-evening.html"><span class="t">구글 앤트로픽 오픈AI의 최신 AI 모델 라인업 및 업데이트 동향</span><span class="d">2026년 11월 20일 밤</span></a></li>
+    <li class="m" data-i="27"><a href="../e/2026-11-20-morning.html"><span class="t">구글 제미나이 4 네온 출시와 앤트로픽 IPO 상장 등 주요 AI 동향</span><span class="d">2026년 11월 20일 낮</span></a></li>
+    <li class="e" data-i="28"><a href="../e/2026-11-19-evening.html"><span class="t">구글 Gemini 4 Neon 출시 및 앤트로픽 IPO 추진 동향</span><span class="d">2026년 11월 19일 밤</span></a></li>
+    <li class="m" data-i="29"><a href="../e/2026-11-19-morning.html"><span class="t">구글 제미나이 4 네온 출시 및 주요 AI 모델 동향</span><span class="d">2026년 11월 19일 낮</span></a></li>
+    <li class="e" data-i="30"><a href="../e/2026-11-18-evening.html"><span class="t">주요 인공지능 모델 출시와 성능 평가 및 활용 관련 소식 동향</span><span class="d">2026년 11월 18일 밤</span></a></li>
+    <li class="m" data-i="31"><a href="../e/2026-11-18-morning.html"><span class="t">오픈에이아이 지피티 6점 2 아스트라 및 신규 인공지능 모델 출시와 루머 동향</span><span class="d">2026년 11월 18일 낮</span></a></li>
+    <li class="e" data-i="32"><a href="../e/2026-11-17-evening.html"><span class="t">대형 AI 모델의 업데이트와 구글의 앤트로픽 대규모 투자 소식</span><span class="d">2026년 11월 17일 밤</span></a></li>
+    <li class="m" data-i="33"><a href="../e/2026-11-17-morning.html"><span class="t">앤스로픽 IPO와 구글 및 오픈AI 신규 AI 모델 유출 및 동향 요약</span><span class="d">2026년 11월 17일 낮</span></a></li>
+    <li class="e" data-i="34"><a href="../e/2026-11-16-evening.html"><span class="t">알리바바와 텐센트의 신규 AI 모델 발표 및 글로벌 업계 동향</span><span class="d">2026년 11월 16일 밤</span></a></li>
+    <li class="m" data-i="35"><a href="../e/2026-11-16-morning.html"><span class="t">구글 제미나이 차기 모델 루머부터 클로드 코드 신기능 및 보안 이슈까지</span><span class="d">2026년 11월 16일 낮</span></a></li>
+    <li class="e" data-i="36"><a href="../e/2026-11-15-evening.html"><span class="t">앤스로픽 구글 AI 모델 업데이트와 이미지 비디오 생성 툴 동향</span><span class="d">2026년 11월 15일 밤</span></a></li>
+    <li class="m" data-i="37"><a href="../e/2026-11-15-morning.html"><span class="t">구글 제미나이 4 및 오픈AI GPT 6.2 신규 모델 동향과 주요 AI 업계 소식</span><span class="d">2026년 11월 15일 낮</span></a></li>
+    <li class="e" data-i="38"><a href="../e/2026-11-14-evening.html"><span class="t">구글 제미나이와 앤트로픽 클로드 및 주요 인공지능 모델 최신 동향</span><span class="d">2026년 11월 14일 밤</span></a></li>
+    <li class="m" data-i="39"><a href="../e/2026-11-14-morning.html"><span class="t">주요 AI 모델 업데이트와 글로벌 기업 및 시장 동향 소식</span><span class="d">2026년 11월 14일 낮</span></a></li>
+    <li class="e" data-i="40"><a href="../e/2026-11-13-evening.html"><span class="t">앤스로픽 IPO와 구글 및 오픈에이아이의 신규 AI 모델 동향</span><span class="d">2026년 11월 13일 밤</span></a></li>
+    <li class="m" data-i="41"><a href="../e/2026-11-13-morning.html"><span class="t">구글 제미나이 4 배포와 엔비디아 젠슨 황 사임 및 주요 AI 동향</span><span class="d">2026년 11월 13일 낮</span></a></li>
+    <li class="e" data-i="42"><a href="../e/2026-11-12-evening.html"><span class="t">엔비디아 젠슨 황 루머부터 주요 AI 모델 업데이트 동향 소식</span><span class="d">2026년 11월 12일 밤</span></a></li>
+    <li class="m" data-i="43"><a href="../e/2026-11-12-morning.html"><span class="t">주요 AI 모델 출시 및 유출 소식과 업계 동향 종합</span><span class="d">2026년 11월 12일 낮</span></a></li>
+    <li class="e" data-i="44"><a href="../e/2026-11-11-evening.html"><span class="t">주요 AI 플랫폼 인수 및 신규 모델 동향 요약</span><span class="d">2026년 11월 11일 밤</span></a></li>
+    <li class="m" data-i="45"><a href="../e/2026-11-11-morning.html"><span class="t">주요 AI 모델 신제품 출시와 성능 벤치마크 및 업계 동향 요약</span><span class="d">2026년 11월 11일 낮</span></a></li>
+    <li class="e" data-i="46"><a href="../e/2026-11-10-evening.html"><span class="t">앤스로픽 클로드 페이블 5.2 출시 및 주요 AI 랩 동향</span><span class="d">2026년 11월 10일 밤</span></a></li>
+    <li class="m" data-i="47"><a href="../e/2026-11-10-morning.html"><span class="t">앤트로픽 신규 모델 출시와 주요 AI 기업 동향</span><span class="d">2026년 11월 10일 낮</span></a></li>
+    <li class="e" data-i="48"><a href="../e/2026-11-09-evening.html"><span class="t">차세대 AI 모델 동향과 오픈소스 및 로보틱스 소식 총정리</span><span class="d">2026년 11월 9일 밤</span></a></li>
+    <li class="m" data-i="49"><a href="../e/2026-11-09-morning.html"><span class="t">주요 AI 모델 미출시 버전 유출 및 차기작 테스트 동향 정리</span><span class="d">2026년 11월 9일 낮</span></a></li>
+    <li class="e" data-i="50"><a href="../e/2026-11-08-evening.html"><span class="t">주요 AI 모델 성능 경쟁과 차세대 기술 개발 동향 요약</span><span class="d">2026년 11월 8일 밤</span></a></li>
+    <li class="m" data-i="51"><a href="../e/2026-11-08-morning.html"><span class="t">알리바바 앤트로픽 딥시크 등 주요 AI 모델 동향 및 업계 소식 요약</span><span class="d">2026년 11월 8일 낮</span></a></li>
+    <li class="e" data-i="52"><a href="../e/2026-11-07-evening.html"><span class="t">구글 제미나이 4 및 오픈에이아이 앤트로픽 주요 인공지능 모델 동향</span><span class="d">2026년 11월 7일 밤</span></a></li>
+    <li class="m" data-i="53"><a href="../e/2026-11-07-morning.html"><span class="t">오픈에이아이 앤스로픽 구글 알리바바의 최신 인공지능 모델 및 개발 동향</span><span class="d">2026년 11월 7일 낮</span></a></li>
+    <li class="e" data-i="54"><a href="../e/2026-11-06-evening.html"><span class="t">주요 AI 모델 소식과 기업 동향 및 하드웨어 전망 요약</span><span class="d">2026년 11월 6일 밤</span></a></li>
+    <li class="m" data-i="55"><a href="../e/2026-11-06-morning.html"><span class="t">주요 AI 모델 업데이트와 벤치마크 및 산업 동향 요약</span><span class="d">2026년 11월 6일 낮</span></a></li>
+    <li class="e" data-i="56"><a href="../e/2026-11-05-evening.html"><span class="t">OpenAI 신규 모델 발표와 업계 유출 소식 및 주요 AI 동향</span><span class="d">2026년 11월 5일 밤</span></a></li>
+    <li class="m" data-i="57"><a href="../e/2026-11-05-morning.html"><span class="t">국내외 주요 AI 모델 출시 전망과 성능 및 인프라 동향 요약</span><span class="d">2026년 11월 5일 낮</span></a></li>
+    <li class="e" data-i="58"><a href="../e/2026-11-04-evening.html"><span class="t">주요 AI 모델 신제품 소식과 산업 동향 및 연구 동향 요약</span><span class="d">2026년 11월 4일 밤</span></a></li>
+    <li class="m" data-i="59"><a href="../e/2026-11-04-morning.html"><span class="t">주요 AI 모델 신제품 출시와 성능 평가 및 업계 동향 요약</span><span class="d">2026년 11월 4일 낮</span></a></li>
+    <li class="e" data-i="60"><a href="../e/2026-11-03-evening.html"><span class="t">앤스로픽 신형 모델 테스트 및 주요 AI 기업 동향 요약</span><span class="d">2026년 11월 3일 밤</span></a></li>
+    <li class="m" data-i="61"><a href="../e/2026-11-03-morning.html"><span class="t">앤스로픽 오픈아이 구글 주요 AI 모델 동향 및 플랜 개편 소식</span><span class="d">2026년 11월 3일 낮</span></a></li>
+    <li class="e" data-i="62"><a href="../e/2026-11-02-evening.html"><span class="t">주요 AI 개발사 미공개 모델 유출 소문 및 벤치마크 동향 요약</span><span class="d">2026년 11월 2일 밤</span></a></li>
+    <li class="m" data-i="63"><a href="../e/2026-11-02-morning.html"><span class="t">앤트로픽과 오프닝AI 등 주요 인공지능 기업 차세대 모델 출시 임박 소식</span><span class="d">2026년 11월 2일 낮</span></a></li>
+    <li class="e" data-i="64"><a href="../e/2026-11-01-evening.html"><span class="t">오픈에이아이 앤스로픽 구글의 주요 AI 모델 및 정책 동향 요약</span><span class="d">2026년 11월 1일 밤</span></a></li>
+    <li class="m" data-i="65"><a href="../e/2026-11-01-morning.html"><span class="t">오픈에이아이 앤스로픽 구글의 주요 인공지능 모델 및 정책 동향</span><span class="d">2026년 11월 1일 낮</span></a></li>
+    <li class="e" data-i="66"><a href="../e/2026-10-31-evening.html"><span class="t">오픈에이아이와 구글 등 주요 인공지능 모델 업데이트 및 유출 소문 동향</span><span class="d">2026년 10월 31일 밤</span></a></li>
+    <li class="m" data-i="67"><a href="../e/2026-10-31-morning.html"><span class="t">구글 제미나이 4 카본 유출과 주요 AI 기업 동향 요약</span><span class="d">2026년 10월 31일 낮</span></a></li>
+    <li class="e" data-i="68"><a href="../e/2026-10-30-evening.html"><span class="t">오픈에이아이 앤트로픽 주요 인공지능 모델 동향과 바이낸스 자금 탈취 사태</span><span class="d">2026년 10월 30일 밤</span></a></li>
+    <li class="m" data-i="69"><a href="../e/2026-10-30-morning.html"><span class="t">미스트랄 라지 4 공개와 오픈AI 이용 한도 상향 등 주요 AI 동향</span><span class="d">2026년 10월 30일 낮</span></a></li>
+    <li class="e" data-i="70"><a href="../e/2026-10-29-evening.html"><span class="t">구글 및 오픈에이아이 등 주요 인공지능 모델 동향과 정책 변화</span><span class="d">2026년 10월 29일 밤</span></a></li>
+    <li class="m" data-i="71"><a href="../e/2026-10-29-morning.html"><span class="t">구글 제미나이 4 카본 공개와 주요 AI 모델 동향</span><span class="d">2026년 10월 29일 낮</span></a></li>
+    <li class="e" data-i="72"><a href="../e/2026-10-28-evening.html"><span class="t">오픈AI 알파 모델 유출부터 수학 벤치마크 결과까지 주요 AI 동향</span><span class="d">2026년 10월 28일 밤</span></a></li>
+    <li class="m" data-i="73"><a href="../e/2026-10-28-morning.html"><span class="t">구글 딥마인드와 오픈에이아이 등 주요 AI 기업 신규 모델 및 벤치마크 동향</span><span class="d">2026년 10월 28일 낮</span></a></li>
+    <li class="e" data-i="74"><a href="../e/2026-10-27-evening.html"><span class="t">OpenAI 앤트로픽 구글 주요 AI 모델 동향 및 벤치마크 소식</span><span class="d">2026년 10월 27일 밤</span></a></li>
+    <li class="m" data-i="75"><a href="../e/2026-10-27-morning.html"><span class="t">오픈에이아이 앤스로픽 신규 모델 발표 및 글로벌 기업 동향</span><span class="d">2026년 10월 27일 낮</span></a></li>
+    <li class="e" data-i="76"><a href="../e/2026-10-26-evening.html"><span class="t">앤트로픽과 구글의 최신 AI 모델 동향 및 보안 시장 전망 요약</span><span class="d">2026년 10월 26일 밤</span></a></li>
+    <li class="m" data-i="77"><a href="../e/2026-10-26-morning.html"><span class="t">주요 AI 모델 출시 루머 및 오픈소스 동향과 업계 소식</span><span class="d">2026년 10월 26일 낮</span></a></li>
+    <li class="e" data-i="78"><a href="../e/2026-10-25-evening.html"><span class="t">앤트로픽 오픈아이 구글 및 글로벌 오픈소스 AI 주요 동향 요약</span><span class="d">2026년 10월 25일 밤</span></a></li>
+    <li class="m" data-i="79"><a href="../e/2026-10-25-morning.html"><span class="t">구글 및 주요 AI 모델 성능 저하 의혹과 관련 동향</span><span class="d">2026년 10월 25일 낮</span></a></li>
+    <li class="e" data-i="80"><a href="../e/2026-10-24-evening.html"><span class="t">앤스로픽 키미 제미니 및 오픈아이 등 주요 인공지능 모델 최신 동향</span><span class="d">2026년 10월 24일 밤</span></a></li>
+    <li class="m" data-i="81"><a href="../e/2026-10-24-morning.html"><span class="t">문샷AI 키미 신모델 출시와 주요 빅테크 AI 동향 요약</span><span class="d">2026년 10월 24일 낮</span></a></li>
+    <li class="e" data-i="82"><a href="../e/2026-10-23-evening.html"><span class="t">클로드 차세대 모델 라우팅부터 앤트로픽과 구글 및 중국 AI 동향</span><span class="d">2026년 10월 23일 밤</span></a></li>
+    <li class="m" data-i="83"><a href="../e/2026-10-23-morning.html"><span class="t">앤스로픽 구글 오픈소스 OpenAI 주요 인공지능 모델 동향</span><span class="d">2026년 10월 23일 낮</span></a></li>
+    <li class="e" data-i="84"><a href="../e/2026-10-22-evening.html"><span class="t">신규 AI 모델 출시와 차기작 테스트 및 보안 취약점 동향</span><span class="d">2026년 10월 22일 밤</span></a></li>
+    <li class="m" data-i="85"><a href="../e/2026-10-22-morning.html"><span class="t">오픈에이아이 보안 취약점 발견부터 주요 빅테크 AI 모델 동향까지</span><span class="d">2026년 10월 22일 낮</span></a></li>
+    <li class="e" data-i="86"><a href="../e/2026-10-21-evening.html"><span class="t">앤스로픽 오픈AI 및 주요 AI 모델 최신 동향과 개발 소식 요약</span><span class="d">2026년 10월 21일 밤</span></a></li>
+    <li class="m" data-i="87"><a href="../e/2026-10-21-morning.html"><span class="t">앤스로픽 오픈아이 구글의 차기 모델 유출 정황과 주요 AI 동향</span><span class="d">2026년 10월 21일 낮</span></a></li>
+    <li class="e" data-i="88"><a href="../e/2026-10-20-evening.html"><span class="t">앤스로픽 오프엔에이 구글 주요 인공지능 모델 동향과 유출 소식 요약</span><span class="d">2026년 10월 20일 밤</span></a></li>
+    <li class="m" data-i="89"><a href="../e/2026-10-20-morning.html"><span class="t">앤스로픽 차기 모델 유출 및 주요 AI 업계 동향 종합</span><span class="d">2026년 10월 20일 낮</span></a></li>
+    <li class="e" data-i="90"><a href="../e/2026-10-19-evening.html"><span class="t">앤스로픽 공익 펀드 설립과 딥시크 성능 비교 및 AI 모델 동향</span><span class="d">2026년 10월 19일 밤</span></a></li>
+    <li class="m" data-i="91"><a href="../e/2026-10-19-morning.html"><span class="t">클로드 오퍼스 독주 속 주요 AI 모델 동향 및 기술 발전</span><span class="d">2026년 10월 19일 낮</span></a></li>
+    <li class="e" data-i="92"><a href="../e/2026-10-18-evening.html"><span class="t">차세대 AI 모델 동향과 GPU 하드웨어 대란 및 업계 소식</span><span class="d">2026년 10월 18일 밤</span></a></li>
+    <li class="m" data-i="93"><a href="../e/2026-10-18-morning.html"><span class="t">딥시크 V4.1과 신규 모델 라우팅 테스트 등 최신 AI 동향 종합</span><span class="d">2026년 10월 18일 낮</span></a></li>
+    <li class="e" data-i="94"><a href="../e/2026-10-17-evening.html"><span class="t">앤스로픽 구글 딥시크 최신 모델 동향과 인공지능 업계 주요 소식</span><span class="d">2026년 10월 17일 밤</span></a></li>
+    <li class="m" data-i="95"><a href="../e/2026-10-17-morning.html"><span class="t">앤스로픽 구글 오픈AI 및 글로벌 AI 업계 최신 동향 요약</span><span class="d">2026년 10월 17일 낮</span></a></li>
+    <li class="e" data-i="96"><a href="../e/2026-10-16-evening.html"><span class="t">구글 제미나이 4.0 아르곤 배포와 클로드 5.5 유출 등 주요 AI 동향</span><span class="d">2026년 10월 16일 밤</span></a></li>
+    <li class="m" data-i="97"><a href="../e/2026-10-16-morning.html"><span class="t">앤스로픽 오픈AI 구글 등 주요 빅테크 AI 모델 개발 및 출시 동향</span><span class="d">2026년 10월 16일 낮</span></a></li>
+    <li class="e" data-i="98"><a href="../e/2026-10-15-evening.html"><span class="t">차세대 AI 모델 동향과 우주 데이터센터 및 개발 최적화 팁</span><span class="d">2026년 10월 15일 밤</span></a></li>
+    <li class="m" data-i="99"><a href="../e/2026-10-15-morning.html"><span class="t">구글 아르곤 출시와 앤트로픽 차기작 루머 등 주요 AI 동향</span><span class="d">2026년 10월 15일 낮</span></a></li>
+    <li class="e" data-i="100"><a href="../e/2026-10-14-evening.html"><span class="t">구글 제미나이 4 신모델 논란과 앤트로픽 클로드 독주 체제</span><span class="d">2026년 10월 14일 밤</span></a></li>
+    <li class="m" data-i="101"><a href="../e/2026-10-14-morning.html"><span class="t">구글 제미나이 4 아르곤 고가 티어 선출시 논란과 업계 동향</span><span class="d">2026년 10월 14일 낮</span></a></li>
+    <li class="e" data-i="102"><a href="../e/2026-10-13-evening.html"><span class="t">구글 제미니 4.0 출시 임박 및 주요 AI 모델 동향</span><span class="d">2026년 10월 13일 밤</span></a></li>
+    <li class="m" data-i="103"><a href="../e/2026-10-13-morning.html"><span class="t">주요 AI 모델 출시 동향과 개발 트렌드 및 커뮤니티 소식</span><span class="d">2026년 10월 13일 낮</span></a></li>
+    <li class="e" data-i="104"><a href="../e/2026-10-12-evening.html"><span class="t">최신 AI 모델 스텔스 테스트와 유출 소식 및 개발자 트렌드 요약</span><span class="d">2026년 10월 12일 밤</span></a></li>
+    <li class="m" data-i="105"><a href="../e/2026-10-12-morning.html"><span class="t">주요 AI 모델 신규 테스트 동향 및 코딩 제작 활용 사례</span><span class="d">2026년 10월 12일 낮</span></a></li>
+    <li class="e" data-i="106"><a href="../e/2026-10-11-evening.html"><span class="t">구글 제미나이와 클로드 신규 모델 찌라시 및 주요 AI 동향 요약</span><span class="d">2026년 10월 11일 밤</span></a></li>
+    <li class="m" data-i="107"><a href="../e/2026-10-11-morning.html"><span class="t">오픈에이아이 구글 앤트로픽 주요 인공지능 모델 및 하드웨어 동향 요약</span><span class="d">2026년 10월 11일 낮</span></a></li>
+    <li class="e" data-i="108"><a href="../e/2026-10-10-evening.html"><span class="t">주요 AI 기업 신모델 개발 동향 및 커뮤니티 소식 요약</span><span class="d">2026년 10월 10일 밤</span></a></li>
+    <li class="m" data-i="109"><a href="../e/2026-10-10-morning.html"><span class="t">구글 제미나이 4와 앤트로픽 클로드 등 최신 AI 모델 출시 루머 및 기술 동향 요약</span><span class="d">2026년 10월 10일 낮</span></a></li>
+    <li class="e" data-i="110"><a href="../e/2026-10-09-evening.html"><span class="t">앤스로픽 구글 오픈AI 등 주요 AI 모델 동향 및 업계 소식</span><span class="d">2026년 10월 9일 밤</span></a></li>
+    <li class="m" data-i="111"><a href="../e/2026-10-09-morning.html"><span class="t">구글 제미나이 4 아르곤 출시 루머와 주요 AI 모델 최신 동향</span><span class="d">2026년 10월 9일 낮</span></a></li>
+    <li class="e" data-i="112"><a href="../e/2026-10-08-evening.html"><span class="t">앤스로픽 오픈AI 구글 등 주요 글로벌 AI 모델 성능 및 동향</span><span class="d">2026년 10월 8일 밤</span></a></li>
+    <li class="m" data-i="113"><a href="../e/2026-10-08-morning.html"><span class="t">구글 제미나이 아르고과 앤트로픽 클로드 하이쿠 등 주요 AI 동향</span><span class="d">2026년 10월 8일 낮</span></a></li>
+    <li class="e" data-i="114"><a href="../e/2026-10-07-evening.html"><span class="t">오픈아이유 수학 논문 대거 공개와 주요 인공지능 기업 동향</span><span class="d">2026년 10월 7일 밤</span></a></li>
+    <li class="m" data-i="115"><a href="../e/2026-10-07-morning.html"><span class="t">구글 앤트로픽 오픈AI 미스트랄 주요 AI 모델 신제품 및 업계 동향 요약</span><span class="d">2026년 10월 7일 낮</span></a></li>
+    <li class="e" data-i="116"><a href="../e/2026-10-06-evening.html"><span class="t">앤스로픽 오픈AI 구글의 주요 AI 모델 최신 동향과 산업 소식 요약</span><span class="d">2026년 10월 6일 밤</span></a></li>
+    <li class="m" data-i="117"><a href="../e/2026-10-06-morning.html"><span class="t">구글 앤트로픽 오픈AI 주요 AI 모델 업데이트 및 시장 동향</span><span class="d">2026년 10월 6일 낮</span></a></li>
+    <li class="e" data-i="118"><a href="../e/2026-10-05-evening.html"><span class="t">오픈에이아이 앤트로픽 구글의 주요 모델 출시 및 정책 동향</span><span class="d">2026년 10월 5일 밤</span></a></li>
+    <li class="m" data-i="119"><a href="../e/2026-10-05-morning.html"><span class="t">주요 AI 모델 성능 비교와 신규 출시 루머 및 활용 동향</span><span class="d">2026년 10월 5일 낮</span></a></li>
+    <li class="e" data-i="120"><a href="../e/2026-10-04-evening.html"><span class="t">앤트로픽과 오픈아이 등 주요 글로벌 인공지능 기업 최신 동향 요약</span><span class="d">2026년 10월 4일 밤</span></a></li>
+    <li class="m" data-i="121"><a href="../e/2026-10-04-morning.html"><span class="t">앤스로픽과 구글 등 주요 AI 모델의 최신 동향 및 업데이트 소식</span><span class="d">2026년 10월 4일 낮</span></a></li>
+    <li class="e" data-i="122"><a href="../e/2026-10-03-evening.html"><span class="t">주요 LLM 성능 비교와 구글 제미나이 요금제 개편 및 AI 업계 동향</span><span class="d">2026년 10월 3일 밤</span></a></li>
+    <li class="m" data-i="123"><a href="../e/2026-10-03-morning.html"><span class="t">차세대 AI 모델 출시 임박과 바이브 코딩 트렌드 및 하드웨어 소식</span><span class="d">2026년 10월 3일 낮</span></a></li>
+    <li class="e" data-i="124"><a href="../e/2026-10-02-evening.html"><span class="t">앤스로픽 오픈아이 구글 등 주요 인공지능 신규 모델 동향 및 성능 평가</span><span class="d">2026년 10월 2일 밤</span></a></li>
+    <li class="m" data-i="125"><a href="../e/2026-10-02-morning.html"><span class="t">구글 제미나이 4 유출과 주요 AI 랩스 최신 동향 요약</span><span class="d">2026년 10월 2일 낮</span></a></li>
+    <li class="e" data-i="126"><a href="../e/2026-10-01-evening.html"><span class="t">구글 제미나이 4 아곤 공개 및 주요 AI 모델 동향 요약</span><span class="d">2026년 10월 1일 밤</span></a></li>
+    <li class="m" data-i="127"><a href="../e/2026-10-01-morning.html"><span class="t">2026년 하반기 주요 AI 모델 동향과 업계 판도 분석</span><span class="d">2026년 10월 1일 낮</span></a></li>
+    <li class="e" data-i="128"><a href="../e/2026-09-30-evening.html"><span class="t">오픈에이전트 출시와 주요 AI 모델별 성능 및 요금 정책 동향</span><span class="d">2026년 9월 30일 밤</span></a></li>
+    <li class="m" data-i="129"><a href="../e/2026-09-30-morning.html"><span class="t">오픈에이아이 신모델 공개와 구독제 개편 및 업계 반응</span><span class="d">2026년 9월 30일 낮</span></a></li>
+    <li class="e" data-i="130"><a href="../e/2026-09-29-evening.html"><span class="t">오픈에이아이 신형 모델 출시 취소와 요금제 개편 논란 및 AI 업계 동향</span><span class="d">2026년 9월 29일 밤</span></a></li>
+    <li class="m" data-i="131"><a href="../e/2026-09-29-morning.html"><span class="t">앤트로픽 클로드 5.5 기습 출시 및 주요 AI 기업 최신 동향 요약</span><span class="d">2026년 9월 29일 낮</span></a></li>
+    <li class="e" data-i="132"><a href="../e/2026-09-28-evening.html"><span class="t">오픈에이아이 개발자 데이 전망과 앤스로픽 및 구글 주요 인공지능 모델 동향</span><span class="d">2026년 9월 28일 밤</span></a></li>
+    <li class="m" data-i="133"><a href="../e/2026-09-28-morning.html"><span class="t">앤트로픽 오픈아이 구글의 신모델 출시 및 글로벌 AI 동향 요약</span><span class="d">2026년 9월 28일 낮</span></a></li>
+    <li class="e" data-i="134"><a href="../e/2026-09-27-evening.html"><span class="t">앤스로픽 오퍼스 5.5 호평과 주요 AI 랩 신모델 출시 동향</span><span class="d">2026년 9월 27일 밤</span></a></li>
+    <li class="m" data-i="135"><a href="../e/2026-09-27-morning.html"><span class="t">앤스로픽 오픈아이 구글 등 주요 인공지능 기업의 차세대 모델 출시 및 생태계 동향 루머 요약</span><span class="d">2026년 9월 27일 낮</span></a></li>
+    <li class="e" data-i="136"><a href="../e/2026-09-26-evening.html"><span class="t">주요 AI 모델 성능 동향과 멀티미디어 제작 및 플랫폼 이슈 요약</span><span class="d">2026년 9월 26일 밤</span></a></li>
+    <li class="m" data-i="137"><a href="../e/2026-09-26-morning.html"><span class="t">앤스로픽 오픈아이 구글 등 주요 AI 기업 최신 모델 동향과 산업 전망</span><span class="d">2026년 9월 26일 낮</span></a></li>
+    <li class="e" data-i="138"><a href="../e/2026-09-25-evening.html"><span class="t">오픈에이아이 앤스로픽 등 주요 인공지능 기업 최신 유출 및 모델 동향 요약</span><span class="d">2026년 9월 25일 밤</span></a></li>
+    <li class="m" data-i="139"><a href="../e/2026-09-25-morning.html"><span class="t">앤스로픽 클로드 5.5 호평 속 주요 AI 모델 최신 동향</span><span class="d">2026년 9월 25일 낮</span></a></li>
+    <li class="e" data-i="140"><a href="../e/2026-09-24-evening.html"><span class="t">앤트로픽 클로드 5.5 압도적 성능과 주요 빅테크 AI 모델 동향</span><span class="d">2026년 9월 24일 밤</span></a></li>
+    <li class="m" data-i="141"><a href="../e/2026-09-24-morning.html"><span class="t">앤트로픽과 구글 및 오픈AI의 차세대 인공지능 모델 주요 동향</span><span class="d">2026년 9월 24일 낮</span></a></li>
+    <li class="e" data-i="142"><a href="../e/2026-09-23-evening.html"><span class="t">앤스로픽 클로드 오푸스 5점 5 출시와 주요 인공지능 기업 동향</span><span class="d">2026년 9월 23일 밤</span></a></li>
+    <li class="m" data-i="143"><a href="../e/2026-09-23-morning.html"><span class="t">앤트로픽 클로드 오퍼스 5.5 기습 출시와 오픈AI 및 구글 등 주요 AI 기업 동향</span><span class="d">2026년 9월 23일 낮</span></a></li>
+    <li class="e" data-i="144"><a href="../e/2026-09-22-evening.html"><span class="t">주요 빅테크 기업 차세대 AI 모델 유출 정보 및 성능 평가 요약</span><span class="d">2026년 9월 22일 밤</span></a></li>
+    <li class="m" data-i="145"><a href="../e/2026-09-22-morning.html"><span class="t">앤스로픽 오퍼스 5.5 출시 임박과 샤오미 미모 2.6 오픈소스 공개</span><span class="d">2026년 9월 22일 낮</span></a></li>
+    <li class="e" data-i="146"><a href="../e/2026-09-21-evening.html"><span class="t">앤트로픽과 오픈아이의 차세대 모델 유출 및 주요 AI 동향 요약</span><span class="d">2026년 9월 21일 밤</span></a></li>
+    <li class="m" data-i="147"><a href="../e/2026-09-21-morning.html"><span class="t">앤스로픽 오픈AI 구글 최신 AI 모델 유출 정보 및 성능 비교 동향</span><span class="d">2026년 9월 21일 낮</span></a></li>
+    <li class="e" data-i="148"><a href="../e/2026-09-20-evening.html"><span class="t">앤스로픽 오픈아이 구글 및 중국계 주요 AI 모델 신제품 출시 동향 소식</span><span class="d">2026년 9월 20일 밤</span></a></li>
+    <li class="m" data-i="149"><a href="../e/2026-09-20-morning.html"><span class="t">구글 앤트로픽 오픈AI 및 중국 진영의 차세대 AI 모델 주요 유출 소식</span><span class="d">2026년 9월 20일 낮</span></a></li>
+    <li class="e" data-i="150"><a href="../e/2026-09-19-evening.html"><span class="t">앤스로픽 클로드 5점 2 및 구글 제미나이 4 시리즈 주요 AI 동향</span><span class="d">2026년 9월 19일 밤</span></a></li>
+    <li class="m" data-i="151"><a href="../e/2026-09-19-morning.html"><span class="t">앤스로픽 신규 모델과 구글 및 중국계 주요 AI 최신 동향 요약</span><span class="d">2026년 9월 19일 낮</span></a></li>
+    <li class="e" data-i="152"><a href="../e/2026-09-18-evening.html"><span class="t">주요 AI 모델 업데이트와 보안 이슈 및 개발 생태계 동향</span><span class="d">2026년 9월 18일 밤</span></a></li>
+    <li class="m" data-i="153"><a href="../e/2026-09-18-morning.html"><span class="t">구글 제미나이 4 유출과 주요 글로벌 AI 랩의 차세대 모델 동향</span><span class="d">2026년 9월 18일 낮</span></a></li>
+    <li class="e" data-i="154"><a href="../e/2026-09-17-evening.html"><span class="t">OpenAI 요금제 개편부터 주요 빅테크 신규 AI 모델 동향까지</span><span class="d">2026년 9월 17일 밤</span></a></li>
+    <li class="m" data-i="155"><a href="../e/2026-09-17-morning.html"><span class="t">OpenAI와 구글의 차세대 AI 모델 동향 및 중국계 루머 정리</span><span class="d">2026년 9월 17일 낮</span></a></li>
+  </ol>
+  <nav class="pager" id="pager" hidden></nav>
+  <div class="foot"><span>네온 두부 / Neon Tofu</span><span>2026년 12월 4일 낮 · 빌드 2026-12-04 06:59</span></div>
+</div>
+<script>
+(function () {
+  var PER = 5;
+  var ol = document.getElementById('past');
+  var pager = document.getElementById('pager');
+  if (!ol || !pager) return;
+  var items = Array.prototype.slice.call(ol.children);
+  if (items.length <= PER) return;
+  var pages = Math.ceil(items.length / PER);
+  var cur = 0;
+  function render() {
+    items.forEach(function (li, i) { li.hidden = Math.floor(i / PER) !== cur; });
+    Array.prototype.forEach.call(pager.children, function (b, i) {
+      b.className = (i === cur) ? 'on' : '';
+      b.setAttribute('aria-current', i === cur ? 'page' : 'false');
+    });
+    if (history.replaceState) history.replaceState(null, '', '#p' + (cur + 1));
+  }
+  for (var i = 0; i < pages; i++) {
+    (function (i) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = String(i + 1);
+      b.addEventListener('click', function () { cur = i; render(); });
+      pager.appendChild(b);
+    })(i);
+  }
+  pager.hidden = false;
+  var m = location.hash.match(/^#p(\d+)$/);
+  if (m) { var n = parseInt(m[1], 10) - 1; if (n >= 0 && n < pages) cur = n; }
+  render();
+})();
+</script>
+</body>
+</html>
