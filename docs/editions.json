@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-05",
+    "slot": "morning",
+    "slot_label": "조간",
+    "published_at": "2026-12-05T06:55:01.567470+09:00",
+    "window_start": "2026-12-04T18:05:01.496236+09:00",
+    "window_end": "2026-12-05T06:05:01.496236+09:00",
+    "title": "앤트로픽 차세대 모델 루머와 구글 및 중국 AI 동향 요약",
+    "chars": 1894,
+    "source_chars": 244948,
+    "title_method": "llm",
+    "brand": "네온 두부"
+  },
+  {
     "date": "2026-12-04",
     "slot": "evening",
     "slot_label": "석간",
