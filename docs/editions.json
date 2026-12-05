@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-06",
+    "slot": "morning",
+    "slot_label": "조간",
+    "published_at": "2026-12-06T06:55:01.836112+09:00",
+    "window_start": "2026-12-05T18:05:01.464871+09:00",
+    "window_end": "2026-12-06T06:05:01.464871+09:00",
+    "title": "앤스로픽과 오픈아이의 보안 공동 성명 발표 및 차세대 모델 개발 동향",
+    "chars": 1607,
+    "source_chars": 125531,
+    "title_method": "llm",
+    "brand": "네온 두부"
+  },
+  {
     "date": "2026-12-05",
     "slot": "evening",
     "slot_label": "석간",
