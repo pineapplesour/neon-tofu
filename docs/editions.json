@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-07",
+    "slot": "morning",
+    "slot_label": "조간",
+    "published_at": "2026-12-07T06:55:02.040529+09:00",
+    "window_start": "2026-12-06T18:05:01.669250+09:00",
+    "window_end": "2026-12-07T06:05:01.669250+09:00",
+    "title": "앤트로픽과 오픈아이 등 주요 차세대 인공지능 모델 테스트 및 동향",
+    "chars": 1527,
+    "source_chars": 129022,
+    "title_method": "llm",
+    "brand": "네온 두부"
+  },
+  {
     "date": "2026-12-06",
     "slot": "evening",
     "slot_label": "석간",
