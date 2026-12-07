@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-08",
+    "slot": "morning",
+    "slot_label": "조간",
+    "published_at": "2026-12-08T06:55:01.887612+09:00",
+    "window_start": "2026-12-07T18:05:01.390549+09:00",
+    "window_end": "2026-12-08T06:05:01.390549+09:00",
+    "title": "앤스로픽과 구글의 차세대 AI 모델 스텔스 라우팅 정황 및 주요 테스트 소식",
+    "chars": 1359,
+    "source_chars": 184512,
+    "title_method": "llm",
+    "brand": "네온 두부"
+  },
+  {
     "date": "2026-12-07",
     "slot": "evening",
     "slot_label": "석간",
