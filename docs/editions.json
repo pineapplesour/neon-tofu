@@ -1,6 +1,19 @@
 [
   {
     "date": "2026-12-10",
+    "slot": "evening",
+    "slot_label": "석간",
+    "published_at": "2026-12-10T18:55:01.950915+09:00",
+    "window_start": "2026-12-10T06:05:01.491936+09:00",
+    "window_end": "2026-12-10T18:05:01.491936+09:00",
+    "title": "주요 AI 모델의 유출 루머와 성능 벤치마크 및 활용 팁 동향",
+    "chars": 1092,
+    "source_chars": 138597,
+    "title_method": "llm",
+    "brand": "네온 두부"
+  },
+  {
+    "date": "2026-12-10",
     "slot": "morning",
     "slot_label": "조간",
     "published_at": "2026-12-10T06:55:01.935850+09:00",
