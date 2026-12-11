@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-11",
+  "slot": "evening",
+  "slot_label": "석간",
+  "published_at": "2026-12-11T18:55:01.195586+09:00",
+  "window_start": "2026-12-11T06:05:01.742093+09:00",
+  "window_end": "2026-12-11T18:05:01.742093+09:00",
+  "title": "앤스로픽 신규 모델 연구 논문 공개 및 주요 AI 업계 동향 요약",
+  "body": "이것만 봐도 배부른 알짜배기만 모았습니다 ## 1. Anthropic 연구 논문 공개 및 내부 모델 라인업 현황 - Anthropic이 재귀적 자기 개선(Recursive Self-Improvement)과 AI 발전 속도에 관한 연구 논문(recursive-self-improvement-and-the-pace-of-ai-progress.pdf)을 공개했습니다. - 논문 및 내부 지표에 따르면 Mythos 5.2(AECI 점수 177)보다 대폭 개선된 내부 모델인 'Model 7'(AECI 점수 186)이 이미 내부 배치되어 테스트를 거친 것으로 나타났습니다. - Anthropic은 안전 검증 및 사전 학습 데이터 정제를 위해 대규모 사전 학습 실행(Model 10 단계 플랜)을 일시 중단한 상태입니다 (루머). - 내부적으로 확인된 Anthropic 라인업별 코드명은 다음과 같습니다. - Opus 5.5: watermelon, wafer - Sonnet 5.5: beignet - Haiku 5.5: verrine - Opus 5: horchata, hotteok, halva, honeycomb - Sonnet 5: sundae, snickerdoodle - Opus 4.8: queso, quiche - Opus 4.7: nougat, nectarine - Opus 4.6: fudge - Fable 5.1: mooncake, melon, marshmallow - Fable 5: fruitcake, fir - Sonnet 4.6: churro ## 2. 주요 프론티어 AI 모델 유출 및 루머 - OpenAI의 신규 모델인 GPT 6.3 Astra가 조만간 공개될 것이라는 소문이 돌고 있습니다 (루머). - 일부 유저들이 테스트 중 Opus 5.6 및 Astra 계열 모델로 라우팅되는 현상을 겪었다고 주장하고 있습니다 (한 유저 주장). - Claude Fable 5.2 및 Opus 모델이 하위 서브에이전트 제어나 긴 문맥(Context) 작업 처리 시 이전 출력을 누락하거나 반복하는 오류가 발생하고 있다는 지적이 나왔습니다 (한 유저 주장). - OpenAI의 개인용 에이전트 서비스 'Dots'의 성능이 다른 경쟁 에이전트에 비해 떨어진다는 평가가 존재합니다 (한 유저 주장). ## 3. 오픈소스 및 신규 AI 프로젝트 소식 - Qwen-9B 모델을 기반으로 토큰을 통해 실시간 행동을 출력하여 사이버펑크 등 AAA급 게임을 직접 플레이할 수 있는 'Lumine-2' 프로젝트가 GitHub에 공개되었습니다. (H100 GPU 256개로 학습 진행) - Antigravity 탈옥(Jailbreak) 관련 코드 및 리포지토리(Minglink/Antigravity-jailbreak)가 공유되었습니다. - Fable 5.2 모델을 활용한 자동화 및 연동 프로젝트(Deathnote-OP-Fable-5.2) 소스가 공유되었습니다. ## 4. AI 서비스 및 기타 플랫폼 업데이트 - LMSYS 임의 평가 플랫폼(Arena)에서 선택형 구독 모델인 'Pro Plan'의 테스트를 시작했습니다. - Pro Plan은 Direct, Side by Side, Agent Mode에서 사용자 직접 최신 프론티어 모델 선택 가능 및 일일 사용 제한 확장을 제공합니다. - 기존 무료 사용자의 일일 기본 이용 권한 및 배틀 모드 투표 기능은 동일하게 유지됩니다. - Claude Code 개발 도구 버전 2.1.339 업데이트를 통해 Code Mode 내 Remote Control 기능, `/background`, `/fork` 명령어가 새롭게 추가되었습니다. - AI 커뮤니티 데스크톱 및 모바일 앱(Phoenix 업데이트 버전)의 GPU 렌더링 및 메인 메모리 사용량이 감소했으나, Linux 환경(Wayland/Hyprland)에서는 프레임 저하 현상이 보고되고 있습니다 (한 유저 주장).",
+  "chars": 1909,
+  "source_chars": 210157,
+  "title_method": "llm",
+  "brand": "네온 두부"
+}
