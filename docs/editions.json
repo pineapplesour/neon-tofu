@@ -1,6 +1,19 @@
 [
   {
     "date": "2026-12-13",
+    "slot": "evening",
+    "slot_label": "석간",
+    "published_at": "2026-12-13T18:55:01.429951+09:00",
+    "window_start": "2026-12-13T06:05:01.704258+09:00",
+    "window_end": "2026-12-13T18:05:01.704258+09:00",
+    "title": "GPT-63 Astra 실사용 평가와 주요 AI 모델 동향",
+    "chars": 1519,
+    "source_chars": 175700,
+    "title_method": "llm",
+    "brand": "네온 두부"
+  },
+  {
+    "date": "2026-12-13",
     "slot": "morning",
     "slot_label": "조간",
     "published_at": "2026-12-13T06:55:01.751275+09:00",
