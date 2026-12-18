@@ -1,6 +1,19 @@
 [
   {
     "date": "2026-12-18",
+    "slot": "evening",
+    "slot_label": "석간",
+    "published_at": "2026-12-18T18:55:01.916754+09:00",
+    "window_start": "2026-12-18T06:05:01.607435+09:00",
+    "window_end": "2026-12-18T18:05:01.607435+09:00",
+    "title": "클로드 코드 업데이트와 주요 AI 모델 출시 루머 및 성능 평가 동향",
+    "chars": 1897,
+    "source_chars": 192390,
+    "title_method": "llm",
+    "brand": "네온 두부"
+  },
+  {
+    "date": "2026-12-18",
     "slot": "morning",
     "slot_label": "조간",
     "published_at": "2026-12-18T06:55:02.167687+09:00",
