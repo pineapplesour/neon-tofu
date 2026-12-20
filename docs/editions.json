@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-21",
+    "slot": "morning",
+    "slot_label": "조간",
+    "published_at": "2026-12-21T06:55:02.146045+09:00",
+    "window_start": "2026-12-20T18:05:01.703912+09:00",
+    "window_end": "2026-12-21T06:05:01.703912+09:00",
+    "title": "주요 AI 모델 최신 동향과 진영별 주요 업데이트 소식",
+    "chars": 2246,
+    "source_chars": 215232,
+    "title_method": "llm",
+    "brand": "네온 두부"
+  },
+  {
     "date": "2026-12-20",
     "slot": "evening",
     "slot_label": "석간",
