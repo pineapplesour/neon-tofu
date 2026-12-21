@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-22",
+    "slot": "morning",
+    "slot_label": "조간",
+    "published_at": "2026-12-22T06:55:01.578587+09:00",
+    "window_start": "2026-12-21T18:05:01.492638+09:00",
+    "window_end": "2026-12-22T06:05:01.492638+09:00",
+    "title": "앤스로픽 클로드 신모델 출시와 오픈에이아이 보이저 프로그램 공개",
+    "chars": 1757,
+    "source_chars": 388665,
+    "title_method": "llm",
+    "brand": "네온 두부"
+  },
+  {
     "date": "2026-12-21",
     "slot": "evening",
     "slot_label": "석간",
