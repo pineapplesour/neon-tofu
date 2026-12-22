@@ -1,6 +1,19 @@
 [
   {
     "date": "2026-12-22",
+    "slot": "evening",
+    "slot_label": "석간",
+    "published_at": "2026-12-22T18:55:01.316042+09:00",
+    "window_start": "2026-12-22T06:05:01.730454+09:00",
+    "window_end": "2026-12-22T18:05:01.730454+09:00",
+    "title": "앤스로픽 신규 모델 발표와 클로드 오푸스 성능 및 주요 AI 동향",
+    "chars": 1595,
+    "source_chars": 269375,
+    "title_method": "llm",
+    "brand": "네온 두부"
+  },
+  {
+    "date": "2026-12-22",
     "slot": "morning",
     "slot_label": "조간",
     "published_at": "2026-12-22T06:55:01.578587+09:00",
