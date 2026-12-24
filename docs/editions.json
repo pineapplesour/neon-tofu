@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-25",
+    "slot": "morning",
+    "slot_label": "조간",
+    "published_at": "2026-12-25T06:55:01.720989+09:00",
+    "window_start": "2026-12-24T18:05:02.072054+09:00",
+    "window_end": "2026-12-25T06:05:02.072054+09:00",
+    "title": "주요 AI 모델 업데이트와 실사용 평가 및 생태계 동향",
+    "chars": 2049,
+    "source_chars": 152990,
+    "title_method": "llm",
+    "brand": "네온 두부"
+  },
+  {
     "date": "2026-12-24",
     "slot": "evening",
     "slot_label": "석간",
