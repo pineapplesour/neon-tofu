@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-29",
+    "slot": "morning",
+    "slot_label": "조간",
+    "published_at": "2026-12-29T06:55:01.949445+09:00",
+    "window_start": "2026-12-28T18:05:02.036093+09:00",
+    "window_end": "2026-12-29T06:05:02.036093+09:00",
+    "title": "주요 프론티어 AI 모델 성능 비교와 신규 모델 출시 동향",
+    "chars": 1244,
+    "source_chars": 161722,
+    "title_method": "llm",
+    "brand": "네온 두부"
+  },
+  {
     "date": "2026-12-28",
     "slot": "evening",
     "slot_label": "석간",
