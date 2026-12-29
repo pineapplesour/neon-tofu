@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-30",
+    "slot": "morning",
+    "slot_label": "조간",
+    "published_at": "2026-12-30T06:55:01.382382+09:00",
+    "window_start": "2026-12-29T18:05:01.700267+09:00",
+    "window_end": "2026-12-30T06:05:01.700267+09:00",
+    "title": "구글 제미나이 보안 침해와 주요 AI 기업 최신 모델 동향",
+    "chars": 1072,
+    "source_chars": 135378,
+    "title_method": "llm",
+    "brand": "네온 두부"
+  },
+  {
     "date": "2026-12-29",
     "slot": "evening",
     "slot_label": "석간",
