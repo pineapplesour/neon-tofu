@@ -1,5 +1,18 @@
 [
   {
+    "date": "2027-01-01",
+    "slot": "morning",
+    "slot_label": "조간",
+    "published_at": "2027-01-01T06:55:01.350392+09:00",
+    "window_start": "2026-12-31T18:05:01.784838+09:00",
+    "window_end": "2027-01-01T06:05:01.784838+09:00",
+    "title": "그록 5 베타 공개부터 오픈 모델과 테슬라 로봇 소식까지의 AI 동향",
+    "chars": 1290,
+    "source_chars": 112089,
+    "title_method": "llm",
+    "brand": "네온 두부"
+  },
+  {
     "date": "2026-12-31",
     "slot": "evening",
     "slot_label": "석간",
