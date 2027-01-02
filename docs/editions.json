@@ -1,6 +1,19 @@
 [
   {
     "date": "2027-01-02",
+    "slot": "evening",
+    "slot_label": "석간",
+    "published_at": "2027-01-02T18:55:01.979173+09:00",
+    "window_start": "2027-01-02T06:05:01.428701+09:00",
+    "window_end": "2027-01-02T18:05:01.428701+09:00",
+    "title": "xAI 그록 5 베타 배포 및 오픈에이아이 앤트로픽 주요 AI 동향",
+    "chars": 1237,
+    "source_chars": 106034,
+    "title_method": "llm",
+    "brand": "네온 두부"
+  },
+  {
+    "date": "2027-01-02",
     "slot": "morning",
     "slot_label": "조간",
     "published_at": "2027-01-02T06:55:02.117823+09:00",
